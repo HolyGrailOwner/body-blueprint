@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "files": {
+    "tips-beginner-mistakes-to-fix.mp4": {
+      "kind": "tips",
+      "article_id": "beginner-mistakes-to-fix",
+      "rendered_on": "2026-12-31",
+      "size_bytes": 4194946
+    },
+    "promo-beginner-mistakes-to-fix.mp4": {
+      "kind": "promo",
+      "article_id": "beginner-mistakes-to-fix",
+      "rendered_on": "2026-12-31",
+      "size_bytes": 3461006
+    }
+  }
+}
