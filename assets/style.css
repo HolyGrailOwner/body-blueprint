@@ -794,6 +794,8 @@ h3 { color: var(--ink); line-height: 1.25; margin: 0 0 0.5em; }
 .cta-band-newsletter .newsletter-form { margin-top: 0; padding-top: 22px; max-width: 640px; }
 .book-ku-note { margin: -16px 0 26px; font-size: 0.9rem; line-height: 1.55; color: var(--muted); max-width: 58ch; }
 .book-ku-note strong { color: var(--gold); }
+.page-ku .section-tight h1.display, .page-book .section-tight h1.display { font-size: clamp(2.4rem, 5vw, 4.2rem); }
+.page-ku h1.display em, .page-ku .lead em { font-family: var(--serif); font-style: italic; font-weight: 700; text-transform: none; color: var(--gold-bright); letter-spacing: -0.01em; }
 /* ---------- Paid companion tracker ---------- */
 .product-hero .lead { margin-bottom: 22px; }
 .product-note { max-width: 60ch; margin: -10px 0 24px; color: var(--muted); font-size: 0.94rem; line-height: 1.6; }
