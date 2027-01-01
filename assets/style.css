@@ -790,6 +790,10 @@ h3 { color: var(--ink); line-height: 1.25; margin: 0 0 0.5em; }
 .free-hero .lead { margin-bottom: 26px; }
 .free-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 30px; }
 .newsletter-form { margin-top: 34px; padding-top: 26px; border-top: 1px solid var(--line); }
+.cta-band-newsletter { margin-top: 26px; }
+.cta-band-newsletter .newsletter-form { margin-top: 0; padding-top: 22px; max-width: 640px; }
+.book-ku-note { margin: -16px 0 26px; font-size: 0.9rem; line-height: 1.55; color: var(--muted); max-width: 58ch; }
+.book-ku-note strong { color: var(--gold); }
 .newsletter-form label { display: block; font-weight: 650; color: var(--ink); margin-bottom: 12px; }
 .newsletter-row { display: flex; flex-wrap: wrap; gap: 10px; }
 .newsletter-row input[type="email"] {
