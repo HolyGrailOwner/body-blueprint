@@ -794,6 +794,19 @@ h3 { color: var(--ink); line-height: 1.25; margin: 0 0 0.5em; }
 .cta-band-newsletter .newsletter-form { margin-top: 0; padding-top: 22px; max-width: 640px; }
 .book-ku-note { margin: -16px 0 26px; font-size: 0.9rem; line-height: 1.55; color: var(--muted); max-width: 58ch; }
 .book-ku-note strong { color: var(--gold); }
+/* ---------- Paid companion tracker ---------- */
+.product-hero .lead { margin-bottom: 22px; }
+.product-note { max-width: 60ch; margin: -10px 0 24px; color: var(--muted); font-size: 0.94rem; line-height: 1.6; }
+.product-note strong { color: var(--gold-bright); }
+.preview-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+.preview-card { margin: 0; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+.preview-card img { display: block; width: 100%; height: auto; }
+.preview-card figcaption { padding: 12px 14px; font-size: 0.82rem; color: var(--muted); line-height: 1.45; }
+.tracker-promo { display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between; padding: 30px 32px; border: 1px solid var(--line-strong); border-radius: var(--radius); background: var(--panel); }
+.tracker-promo h2 { margin: 0 0 8px; font-size: clamp(1.6rem, 2.8vw, 2.3rem); }
+.tracker-promo p { margin: 0; max-width: 62ch; }
+@media (max-width: 980px) { .preview-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .preview-grid { grid-template-columns: 1fr; } }
 .newsletter-form label { display: block; font-weight: 650; color: var(--ink); margin-bottom: 12px; }
 .newsletter-row { display: flex; flex-wrap: wrap; gap: 10px; }
 .newsletter-row input[type="email"] {
